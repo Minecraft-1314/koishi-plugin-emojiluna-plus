@@ -1,0 +1,33 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "lib": ["es2022"],
+        "rootDir": "src",
+        "outDir": "lib",
+        "declaration": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "resolveJsonModule": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "baseUrl": ".",
+        "paths": {
+            "koishi-plugin-chatluna": [
+                "../../node_modules/koishi-plugin-chatluna/lib/index.d.ts",
+                "node_modules/koishi-plugin-chatluna/lib/index.d.ts"
+            ],
+            "koishi-plugin-chatluna/*": [
+                "../../node_modules/koishi-plugin-chatluna/lib/*",
+                "node_modules/koishi-plugin-chatluna/lib/*"
+            ],
+            "jimp": [
+                "../../node_modules/koishi-plugin-emojiluna-plus/node_modules/jimp/dist/commonjs/index.d.ts",
+                "node_modules/jimp/dist/commonjs/index.d.ts"
+            ]
+        },
+        "types": ["node"]
+    },
+    "include": ["src"]
+}

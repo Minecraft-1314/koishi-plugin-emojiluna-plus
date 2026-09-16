@@ -1,0 +1,102 @@
+{
+  "name": "koishi-plugin-emojiluna-plus",
+  "description": "Koishi 智能表情包管理插件（emojiluna fork），支持群聊/私聊自动获取表情包、AI自动分类打标、WebUI管理与HTTP API",
+  "version": "0.0.4",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "clean": "rimraf lib"
+  },
+  "keywords": [
+    "chatbot",
+    "koishi",
+    "plugin",
+    "emoji",
+    "stickers",
+    "meme",
+    "表情包",
+    "自动获取",
+    "自动采集",
+    "群聊",
+    "私聊",
+    "AI分类",
+    "AI打标",
+    "去重",
+    "感知哈希",
+    "相似图检测",
+    "分类管理",
+    "标签管理",
+    "文件夹导入",
+    "webui",
+    "chatluna",
+    "langchain",
+    "debug",
+    "onebot",
+    "napcat",
+    "llbot",
+    "http-api",
+    "去重缓存",
+    "限流"
+  ],
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@jimp/core": "^1.6.0",
+    "@langchain/core": "^0.3.80",
+    "formidable": "^3.5.4",
+    "gifuct-js": "^2.1.2",
+    "jimp": "^1.6.0"
+  },
+  "peerDependencies": {
+    "@koishijs/plugin-console": "^5.30.11",
+    "@koishijs/plugin-server": "^3.2.7",
+    "koishi": "^4.18.9",
+    "koishi-plugin-chatluna": "^1.4.0-alpha.14"
+  },
+  "peerDependenciesMeta": {
+    "@koishijs/plugin-console": {
+      "optional": true
+    },
+    "@koishijs/plugin-server": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Minecraft-1314/koishi-plugin-emojiluna-plus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Minecraft-1314/koishi-plugin-emojiluna-plus/issues"
+  },
+  "homepage": "https://github.com/Minecraft-1314/koishi-plugin-emojiluna-plus#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "koishi": {
+    "description": {
+      "zh": "Koishi 智能表情包管理插件（emojiluna fork），支持群聊/私聊自动获取表情包、AI自动分类打标、WebUI管理与HTTP API"
+    },
+    "service": {
+      "implements": [
+        "emojiluna"
+      ],
+      "required": [
+        "chatluna",
+        "database"
+      ],
+      "optional": [
+        "server",
+        "console"
+      ]
+    }
+  }
+}
