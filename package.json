@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-emojiluna-plus",
   "description": "Koishi 智能表情包管理插件（emojiluna fork），支持群聊/私聊自动获取表情包、AI自动分类打标、WebUI管理与HTTP API",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
